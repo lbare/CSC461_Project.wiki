@@ -1,4 +1,4 @@
-# Video Composition Techniques
+# Video Compositing Techniques
 ### Team Members
 - Mark Felea-Motet (V00904671)
 - Bob Liu (V00937824)
