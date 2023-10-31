@@ -1,5 +1,4 @@
-# CSC 461 Project Proposal
-## Video Composition Techniques
+# Video Composition Techniques
 
 ### Team Members
 - Mark Felea-Motet (V00904671)
