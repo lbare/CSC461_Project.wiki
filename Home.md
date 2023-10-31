@@ -5,7 +5,8 @@
 - Levi Bare (V00965748)
 
 ---
-[Project Proposal (Google Docs)](https://docs.google.com/document/d/1QEqtDc0BWBiXZUYDOkB0BEbOoa6j-KRw4rC3DIqpBBA/edit?usp=sharing)
+## Project Proposal
+[Google Docs Link](https://docs.google.com/document/d/1QEqtDc0BWBiXZUYDOkB0BEbOoa6j-KRw4rC3DIqpBBA/edit?usp=sharing)
 
 ### Problem Statement: What's the problem? Why is it important?
 Combining video from multiple sources into a single composition while remaining visually seamless is a significant problem in video editing. Video composition is fundamental in industries like film and advertising. Without it, our video-related media would not be anywhere near as visually interesting and engaging as it is today.
