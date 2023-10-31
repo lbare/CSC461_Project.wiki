@@ -14,6 +14,8 @@ Sticking to our proposed schedule, we researched major video composition techniq
 
 These are each complex techniques that could have an entire research project dedicated to them, so for future work we need to narrow down even more.
 
+For the ones we select, we want to do in-depth research on how they work and find examples of them being used in modern media. Some of the implementations of these techniques are proprietary so we need to consider that it may be difficult to ascertain specific, low-level details.
+
 ## Week of November 6th
 
 ## Week of November 20th
