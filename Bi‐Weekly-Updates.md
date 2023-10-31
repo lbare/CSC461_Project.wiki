@@ -1,8 +1,6 @@
 # Bi-Weekly Updates
 
 ## Week of October 23rd
-
-### Progress Made
 Sticking to our proposed schedule, we researched major video composition techniques. We narrowed down the techniques to the following:
 
 - Rotoscoping
@@ -11,10 +9,8 @@ Sticking to our proposed schedule, we researched major video composition techniq
 - Motion Tracking
 - Frame Interpolation (AI and standard techniques)
 - Time Remapping
-- AI Outpainting/Inpainting
+- [AI Outpainting/Inpainting](https://youtu.be/Ksw8jySC_Lc?si=Ko2-EruW00KsqFqr)
 - Virtual Production LED Walls
-
-### Technical challenges met, solved and remaining
 
 ## Week of November 6th
 
