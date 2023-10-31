@@ -1,4 +1,7 @@
 # Video Compositing Techniques
+
+![Roto Brush](https://github.com/lbare/CSC461_Project/assets/47171417/b0502742-8fa1-456e-affd-26f3d913de99)
+
 ### Team Members
 - Mark Felea-Motet (V00904671)
 - Bob Liu (V00937824)
