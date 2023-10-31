@@ -12,6 +12,8 @@ Sticking to our proposed schedule, we researched major video composition techniq
 - [AI Outpainting/Inpainting](https://youtu.be/Ksw8jySC_Lc?si=Ko2-EruW00KsqFqr)
 - Virtual Production LED Walls
 
+These are each complex techniques that could have an entire research project dedicated to them, so for future work we need to narrow down even more.
+
 ## Week of November 6th
 
 ## Week of November 20th
