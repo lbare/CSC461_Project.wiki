@@ -17,7 +17,7 @@ These are each complex techniques that could have an entire research project ded
 For the ones we select, we want to do in-depth research on how they work and find examples of them being used in modern media. Some of the implementations of these techniques are proprietary so we need to consider that it may be difficult to ascertain specific, low-level details.
 
 ## Week of November 6th
-Please see https://github.com/lbare/CSC461_Project/wiki/Mid%E2%80%90Semester-Project-Update
+Please see [Mid‐Semester Project Update](https://github.com/lbare/CSC461_Project/wiki/Mid%E2%80%90Semester-Project-Update)
 
 ## Week of November 20th
 
