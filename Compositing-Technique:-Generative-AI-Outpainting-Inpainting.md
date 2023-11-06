@@ -26,6 +26,14 @@ Inpainting involves AI filling in missing or damaged parts of an image or video,
 |--------|-------|
 | ![mona-lisa_custom-31a0453b88a2ebcb12c652bce5a1e9c35730a132-s1100-c50](https://github.com/lbare/CSC461_Project/assets/47171417/d452357d-9cba-4859-9f07-733a35dfc035) | ![monalisahat](https://github.com/lbare/CSC461_Project/assets/47171417/053219fd-f2ca-4352-a778-b5ce5b9b26c0) |
 
+### Example Uses
+* Blending different elements from multiple images seamlessly, especially when combining elements that didn't originally have the same background
+* Restoring old photos and videos by removing scratches, faded areas, or other visual artifacting
+* Restoring corrupted data or heavy artfacting in streamed visual media
+* Replacing objects within frame of a video set (e.g. replace a garbage can with a nice closet)
+* Removing unwanted objects in frame such as other tourists in a photo
+* Many, many more...
+
 # Real Example of Inpainting and Outpainting Together
 Recently I ([@markmotet](https://www.github.com/markmotet)) worked on a video edit where I wanted to make Black Widow in scene from The Winter Soldier look like she disappeared after getting shot. 
 
@@ -45,14 +53,6 @@ After outpainting/inpainting, this process looks like this:
 | Before | After | Final Result |
 |--------|-------|--------------|
 | ![BlackWidow1](https://github.com/lbare/CSC461_Project/assets/47171417/6def6563-51ef-45e9-b647-5c7ebc00f6be) | ![BlackWidow2](https://github.com/lbare/CSC461_Project/assets/47171417/0a7a48ba-a934-45ce-ac8b-ef1c1165e374) | ![ezgif-3-2f505d9aed](https://github.com/lbare/CSC461_Project/assets/47171417/dabf495b-a965-413f-bb5e-749d6c2a0a99) |
-
-### Example Uses
-* Blending different elements from multiple images seamlessly, especially when combining elements that didn't originally have the same background
-* Restoring old photos and videos by removing scratches, faded areas, or other visual artifacting
-* Restoring corrupted data or heavy artfacting in streamed visual media
-* Replacing objects within frame of a video set (e.g. replace a garbage can with a nice closet)
-* Removing unwanted objects in frame such as other tourists in a photo
-* Many, many more...
 
 # Sources
 [1] M. Haapoja, "Make FAKE Sets With This AI Tool For VIDEO," YouTube, Jul. 10, 2023. [Video]. Available: https://youtu.be/-DMU_pJ0YNY?si=SwQWHiViQkbsNwln. [Accessed: Nov. 6, 2023].
