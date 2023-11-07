@@ -7,7 +7,7 @@
   * Personal work experience has been incorporated, showcasing practical applications of these AI techniques in video editing.
   * The 'Real Example of Inpainting and Outpainting Together' section has been included to provide a step-by-step process transformation enabled by AI tools for multimedia content creation.
 
-* Added new page: [Compositing Technique: Frame Interpolation](https://github.com/lbare/CSC461_Project/wiki/Compositing-Technique:-Frame-Interpolation-in-Video-Production)
+* Added new page: [Compositing Technique: Frame Interpolation](https://github.com/lbare/CSC461_Project/wiki/Compositing-Technique:-Frame-Interpolation)
   * An overview on how Frame Interpolation works
   * Includes use cases & techniques 
 
