@@ -11,6 +11,11 @@
   * An overview on how Frame Interpolation works
   * Includes use cases & techniques 
 
+* Added new page: [Compositing Technique: Colour Correction and Colour Grading](https://github.com/lbare/CSC461_Project/wiki/Compositing-Technique:-Colour-Correction-and-Colour-Grading)
+  * Background in the science of digital colour
+  * How and why colour is manipulated in the correction and grading process, and how the two differ from a creative standpoint
+  * The integration of AI into these processes
+
 ## Progress Related to Schedule
 The project is currently on track with the timeline outlined in our proposal, however rather than have a specific section for video editing software like we proposed, we are instead focusing on the compositing techniques themselves.
 
@@ -24,6 +29,8 @@ The project is currently on track with the timeline outlined in our proposal, ho
 * [Inpainting/Outpainting](https://github.com/lbare/CSC461_Project/wiki/Compositing-Technique:-Generative-AI-Outpainting-Inpainting) solves the issue of seamless compositing under some conditions (photo or mostly stationary video)
 
 * [Compositing Technique: Frame Interpolation](https://github.com/lbare/CSC461_Project/wiki/Compositing-Technique:-Frame-Interpolation) helps solve issues with temporal upscaling, these include slow-mo footage, old footage, or otherwise low frame-rate footage. 
+
+* [Compositing Technique: Colour Correction and Colour Grading](https://github.com/lbare/CSC461_Project/wiki/Compositing-Technique:-Colour-Correction-and-Colour-Grading) mitigates the problem of images having different visual characteristics and not matching within a video, and allows for further creative direction of a certain visual look.
 
 #### Remaining
 
