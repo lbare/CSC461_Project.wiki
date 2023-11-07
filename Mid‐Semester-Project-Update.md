@@ -23,7 +23,7 @@ The project is currently on track with the timeline outlined in our proposal, ho
 #### Solved
 * [Inpainting/Outpainting](https://github.com/lbare/CSC461_Project/wiki/Compositing-Technique:-Generative-AI-Outpainting-Inpainting) solves the issue of seamless compositing under some conditions (photo or mostly stationary video)
 
-*[Compositing Technique: Frame Interpolation](https://github.com/lbare/CSC461_Project/wiki/Compositing-Technique:-Frame-Interpolation) helps solve issues with temporal upscaling, these include slow-mo footage, old footage, or otherwise low frame-rate footage. 
+* [Compositing Technique: Frame Interpolation](https://github.com/lbare/CSC461_Project/wiki/Compositing-Technique:-Frame-Interpolation) helps solve issues with temporal upscaling, these include slow-mo footage, old footage, or otherwise low frame-rate footage. 
 
 #### Remaining
 
