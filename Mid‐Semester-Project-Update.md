@@ -1,11 +1,15 @@
 # Mid-Semester Project Update
 
 ## Website and Proposal Updates/Changes
-* Added new new page: [Compositing Technique: Generative AI Outpainting Inpainting](https://github.com/lbare/CSC461_Project/wiki/Compositing-Technique:-Generative-AI-Outpainting-Inpainting)
+* Added new page: [Compositing Technique: Generative AI Outpainting Inpainting](https://github.com/lbare/CSC461_Project/wiki/Compositing-Technique:-Generative-AI-Outpainting-Inpainting)
   * We have detailed descriptions and examples of outpainting and inpainting techniques made possible by tools such as Dalle-2, Stable Diffusion, and Photoshop’s generative fill/expand.
   * Added visual before-and-after comparisons to illustrate the concepts of outpainting and inpainting.
   * Personal work experience has been incorporated, showcasing practical applications of these AI techniques in video editing.
   * The 'Real Example of Inpainting and Outpainting Together' section has been included to provide a step-by-step process transformation enabled by AI tools for multimedia content creation.
+
+* Added new page: [Compositing Technique: Frame Interpolation in Video Production](https://github.com/lbare/CSC461_Project/wiki/Compositing-Technique:-Frame-Interpolation-in-Video-Production)
+  * An overview on how Frame Interpolation works
+  * Includes use cases & techniques 
 
 ## Progress Related to Schedule
 The project is currently on track with the timeline outlined in our proposal, however rather than have a specific section for video editing software like we proposed, we are instead focusing on the compositing techniques themselves.
