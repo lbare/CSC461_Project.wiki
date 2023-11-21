@@ -26,5 +26,9 @@ Please see [Mid‐Semester Project Update](https://github.com/lbare/CSC461_Proje
   * Insights into the use of Avidemux, an outdated software that facilitates datamoshing but is prone to crashes.
   * Historical context, highlighting the mainstream popularity of the glitch aesthetic
 
+* Updated Page: [Frame Interpolation](https://github.com/lbare/CSC461_Project/wiki/Compositing-Technique:-Frame-Interpolation)
+  * Added use cases and techniques that were missed earlier
+  * Visual Aid added in the form of a gif
+  * Added issues facing interpolation
 
 ## Week of December 4th
