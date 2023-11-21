@@ -31,4 +31,10 @@ Please see [Mid‐Semester Project Update](https://github.com/lbare/CSC461_Proje
   * Visual Aid added in the form of a gif
   * Added issues facing interpolation
 
+* Updated Page: [Colour Correction and Colour Grading](https://github.com/lbare/CSC461_Project/wiki/Compositing-Technique:-Colour-Correction-and-Colour-Grading)
+  * Explored HDR colour space and it's place in correction and grading
+  * Similarly, added LOG video and how it compares with things like HDR
+  * Add images comparing the differences in HDR, SDR and LOG colour video
+
+
 ## Week of December 4th
