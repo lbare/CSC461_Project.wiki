@@ -20,5 +20,11 @@ For the ones we select, we want to do in-depth research on how they work and fin
 Please see [Mid‐Semester Project Update](https://github.com/lbare/CSC461_Project/wiki/Mid%E2%80%90Semester-Project-Update)
 
 ## Week of November 20th
+* Added new page: Datamoshing Techniques in Video Editing
+  * An in-depth explanation of the datamoshing technique, a popular artistic video editing effect.
+  * Detailed descriptions of the two main sub-types: I-frame deletion and P-frame duplication, including their processes and effects.
+  * Insights into the use of Avidemux, an outdated software that facilitates datamoshing but is prone to crashes.
+  * Historical context, highlighting the mainstream popularity of the glitch aesthetic
+
 
 ## Week of December 4th
