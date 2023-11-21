@@ -15,6 +15,22 @@ While "under the hood" colour grading is a somewhat identical process to colour 
 
 ![Lut-Free-Luts-Free-LUT-Downloads-Color-Grade-StudioBinder](https://github.com/lbare/CSC461_Project/assets/47727379/d5c37d85-6125-4f73-8c65-e6fd3443aaad)
 
+## High Dynamic Range (HDR)
+
+High Dynamic Range images offer a more comprehensive range of colours and contrasts compared to Standard Dynamic Range (SDR). This allows for darker blacks, brighter whites, and a wider spectrum of colours. HDR achieves this by increasing the bit depth of images, often to 10 or 12 bits, allowing for more detailed colour gradations and an expanded colour gamut.
+
+In HDR, the increased dynamic range allows for more detail in both the brightest and darkest parts of an image that can typically get washed out. This feature is particularly beneficial in color correction, as it enables colorists to retrieve and enhance details that would otherwise be lost in shadows or highlights. HDR’s wider colour gamut enables more accurate colour representation, especially in areas of extreme brightness and darkness. This allows for more natural and nuanced colour adjustments in post-production. Colour grading HDR images can give more flexibility in colour grading, which can be pushed to extremes.
+
+![](https://www.winxdvd.com/seo-img/convert-4k-video/hdr-vs-sdr.jpg)
+
+## LOG Color Profiles
+
+LOG video recording is a powerful tool in the realm of color grading and correction, designed to maximize the dynamic range captured by a camera similar to HDR. Unlike standard video, which compresses the dynamic range to fit within the limitations of conventional display technology, log video captures footage with a flat, grey look that preserves details in both the highlights and shadows, providing a much wider dynamic range. Log footage essentially records more information about the luminance and color of a scene, storing it in a way that is more representative of how cameras perceive light, rather than how humans see it. This expanded dynamic range is especially beneficial when shooting in high-contrast environments or when aiming to achieve a specific artistic look in post-production.
+
+In the color grading and correction process, log footage offers significantly more flexibility. The flat, desaturated profile of log video serves as a neutral starting point, allowing colorists to change a broader range of tones and colors without compromising image quality. This is particularly crucial for scenes requiring detailed adjustments in color or contrast, as log footage retains more detail and offers more control over these aspects. When grading log footage, it’s essential to apply an appropriate color space transformation or a look-up table to convert the flat log image into a more visually appealing and realistic image. This step is the foundation of the grading process, enabling colorists to creatively enhance the image while maintaining natural skin tones, balanced exposure, and a harmonious color palette.
+
+![](https://postpace.io/blog/wp-content/uploads/2020/05/LogC-Arri-vs-.jpg)
+
 ## AI Assisted Tools
 
 Many video compositing applications are starting to implement AI-assisted features with further promises of time-saving and creative improvements on a typical editor's workflow. One mainstream video editor by Adobe, called Premiere Pro, has implemented the following AI color tools in their recent update:
