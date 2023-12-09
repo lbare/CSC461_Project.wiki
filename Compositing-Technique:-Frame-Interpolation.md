@@ -10,6 +10,8 @@ Credit: https://i.imgur.com/f8Hknfw.gif
 ## Techniques
 Frame interpolation is a technique used to create new frames between existing ones to fill in the gaps that cause choppiness in videos. There are several techniques for frame interpolation, including:
 
+## Kernal Based Methods
+
 ### Temporal Frame Blending
 **Description**: This method creates intermediate frames by blending pixels from adjacent frames. It's a straightforward technique where each pixel's position in the interpolated frame is a weighted average of its positions in the original frames.
 
