@@ -25,6 +25,15 @@ Frame interpolation is a technique used to create new frames between existing on
 
 **Cons**: More computationally intensive; can produce artifacts if motion estimation is inaccurate.
 
+### Morphological Interpolation
+
+**Description**: Used mainly in animation, this technique involves morphing shapes from one frame to another, particularly useful for facial animations or transformations.
+
+**Pros**: Highly effective for specific applications like character animation; can create very natural transitions.
+
+**Cons**: Limited to scenarios where morphing is applicable; requires detailed understanding of the objects being morphed.
+
+
 ### Optical Flow-Based Interpolation
 
 **Description**: This technique calculates the motion of objects in a scene (optical flow) and uses this information to interpolate new frames. It analyzes the direction and speed of pixel movement.
@@ -40,14 +49,6 @@ Frame interpolation is a technique used to create new frames between existing on
 **Pros**: High accuracy and quality; excellent at handling complex and varied motions.
 
 **Cons**: Requires significant computational power and training data; potential for overfitting to specific types of motion.
-
-### Morphological Interpolation
-
-**Description**: Used mainly in animation, this technique involves morphing shapes from one frame to another, particularly useful for facial animations or transformations.
-
-**Pros**: Highly effective for specific applications like character animation; can create very natural transitions.
-
-**Cons**: Limited to scenarios where morphing is applicable; requires detailed understanding of the objects being morphed.
 
 ## Use cases
 
