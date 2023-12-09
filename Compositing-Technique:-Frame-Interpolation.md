@@ -35,6 +35,7 @@ Frame interpolation is a technique used to create new frames between existing on
 
 **Cons**: Limited to scenarios where morphing is applicable; requires detailed understanding of the objects being morphed.
 
+## Flow Based Interpolation 
 
 ### Optical Flow-Based Interpolation
 
@@ -43,6 +44,8 @@ Frame interpolation is a technique used to create new frames between existing on
 **Pros**: Capable of handling complex and non-linear motions; produces high-quality results.
 
 **Cons**: Computationally demanding; can result in artifacts if the optical flow is inaccurately estimated.
+
+## Direct Prediction Model
 
 ### Deep Learning-Based Interpolation
 
