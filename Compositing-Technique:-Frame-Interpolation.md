@@ -17,14 +17,6 @@ Frame interpolation is a technique used to create new frames between existing on
 
 **Cons**: Can result in unrealistic motion blur; not suitable for videos with fast or complex motion.
 
-### Bidirectional Interpolation
-
-**Description**: This method utilizes information from both the preceding and following frames to interpolate a new frame, creating a blend that considers motion from both directions.
-
-**Pros**: Provides smoother transitions in motion; useful for certain video editing tasks.
-
-**Cons**: Can be more complex to implement; potential for increased artifacts if motions from both directions conflict.
-
 ### Motion-Compensated Interpolation (MCI)
 
 **Description**: MCI estimates and compensates for the motion between frames. It tracks pixel movement and applies these motion vectors to generate intermediate frames.
